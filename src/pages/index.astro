@@ -1,0 +1,565 @@
+---
+import '../styles/global.css';
+import ChatGPT from '../components/chat_gpt.astro';
+import Gemini from '../components/gemini.astro';
+import Google from '../components/google.astro';
+import Twitter from '../components/twitter.astro';
+import TikTok from '../components/tiktok.astro';
+---
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="generator" content={Astro.generator} />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <title>Andres Felipe Cardona | Portafolio de Inteligencia Tecnológica</title>
+  <meta name="description" content="Portafolio profesional de Andres Felipe Cardona. Futuro ingeniero informático, análisis tecnológico, tendencias de mercado y planificación estratégica a 5 años." />
+  <meta property="og:title" content="Andres Felipe Cardona | Portafolio de Inteligencia" />
+  <meta property="og:description" content="Andres Felipe Cardona - Análisis de tendencias, oportunidades estratégicas y plan de 5 años." />
+</head>
+
+<body>
+
+  <!-- Scanline effect -->
+  <div class="scanline"></div>
+
+  <!-- Grid overlay -->
+  <div class="grid-overlay"></div>
+
+  <!-- Particles canvas -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <a href="#inicio" class="nav-logo">ANDRES<span style="color:#fff">CARDONA</span></a>
+    <ul class="nav-links">
+      <li><a href="#quien-soy">01 / Quién soy</a></li>
+      <li><a href="#fuentes">02 / Fuentes</a></li>
+      <li><a href="#tendencias">03 / Tendencias</a></li>
+      <li><a href="#oportunidades">04 / Oportunidades</a></li>
+      <li><a href="#plan">05 / Plan</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="inicio" class="hero">
+    <div class="hero-bg-ring"></div>
+    <div class="hero-bg-ring"></div>
+    <div class="hero-bg-ring"></div>
+    <div class="hero-bg-ring"></div>
+
+    <p class="hero-badge">// Portafolio de Inteligencia Estratégica &amp; Tecnológica</p>
+
+    <h1 class="hero-title">
+      <span class="line1">Andres Felipe</span>
+      <span class="line2">Cardona</span>
+    </h1>
+
+    <p class="hero-subtitle">
+      Futuro ingeniero informático y desarrollador full stack apasionado por la tecnología 
+      y por crear soluciones con impacto real a través del análisis de datos y la inteligencia estratégica.
+    </p>
+
+    <div class="hero-cta-group">
+      <a href="#quien-soy" class="btn-primary">
+        <span>▶</span> Explorar Portafolio
+      </a>
+      <a href="#plan" class="btn-secondary">
+        <span>◆</span> Ver Plan 5 Años
+      </a>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>scroll</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ===== QUIÉN SOY ===== -->
+  <section id="quien-soy">
+    <div class="section-container">
+      <p class="section-label reveal">01 &mdash; Identidad</p>
+      <h2 class="section-title reveal">¿Quién <span>Soy?</span></h2>
+      <div class="section-divider reveal"></div>
+
+      <div class="about-grid">
+        <div class="about-avatar-container reveal">
+          <div class="about-orbit about-orbit-1">
+            <div class="orbit-dot"></div>
+          </div>
+          <div class="about-orbit about-orbit-2">
+            <div class="orbit-dot"></div>
+          </div>
+          <div class="about-avatar-hex">
+            <span class="about-avatar-icon">🧠</span>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <p class="reveal">
+            <strong>Andres Felipe Cardona</strong> &mdash; Futuro ingeniero informático y desarrollador full stack certificado en DevOps, apasionado por la tecnología y por crear soluciones con impacto real.
+          </p>
+          <p class="reveal reveal-delay-1">
+            Durante mi formación he adquirido experiencia en tecnologías como <strong>Python y React</strong>, siempre con el interés de entender a profundidad cómo funcionan los sistemas y cómo optimizarlos.
+          </p>
+          <p class="reveal reveal-delay-2">
+            Soy analítico, curioso y autodidacta, motivado por el aprendizaje constante y los nuevos retos, con un enfoque en el crecimiento profesional y la mejora continua.
+          </p>
+
+          <div class="about-stats reveal reveal-delay-3">
+            <div class="glass-card stat-box">
+              <span class="stat-number" data-target="50">0</span>
+              <span class="stat-label">Fuentes activas</span>
+            </div>
+            <div class="glass-card stat-box">
+              <span class="stat-number" data-target="12">0</span>
+              <span class="stat-label">Tendencias mapeadas</span>
+            </div>
+            <div class="glass-card stat-box">
+              <span class="stat-number" data-target="5">0</span>
+              <span class="stat-label">Años de visión</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FUENTES ===== -->
+  <section id="fuentes" class="sources-section">
+    <div class="section-container">
+      <p class="section-label reveal">02 &mdash; Inteligencia</p>
+      <h2 class="section-title reveal">¿De dónde saco mi <span>Información?</span></h2>
+      <div class="section-divider reveal"></div>
+
+      <div class="sources-grid">
+        <div class="glass-card source-card reveal">
+          <div class="source-icon">
+            <TikTok style="width: 32px; height: 32px;" />
+          </div>
+          <h3 class="source-title">TikTok</h3>
+          <p class="source-desc">
+            Uso TikTok para estar al pendiente de las tendencias emergentes y ver cómo la tecnología impacta la cultura popular de forma inmediata.
+          </p>
+          <div class="source-tags">
+            <span class="tag">Tendencias</span>
+            <span class="tag">Short-form</span>
+          </div>
+        </div>
+
+        <div class="glass-card source-card reveal reveal-delay-1">
+          <div class="source-icon">
+            <Gemini style="width: 32px; height: 32px;" />
+          </div>
+          <h3 class="source-title">Google Gemini</h3>
+          <p class="source-desc">
+            Utilizo Gemini para que me explique conceptos complejos a profundidad y me ayude a conectar diferentes áreas de conocimiento técnico.
+          </p>
+          <div class="source-tags">
+            <span class="tag">Deep Learning</span>
+            <span class="tag">Explicaciones</span>
+          </div>
+        </div>
+
+        <div class="glass-card source-card reveal reveal-delay-2">
+          <div class="source-icon">
+            <ChatGPT style="width: 32px; height: 32px;" />
+          </div>
+          <h3 class="source-title">ChatGPT</h3>
+          <p class="source-desc">
+            Lo uso como un tutor personal para profundizar en lógica de programación y resolver dudas específicas sobre desarrollo Full Stack.
+          </p>
+          <div class="source-tags">
+            <span class="tag">Tutoría</span>
+            <span class="tag">Debugging</span>
+          </div>
+        </div>
+
+        <div class="glass-card source-card reveal reveal-delay-1">
+          <div class="source-icon">
+            <Twitter style="width: 32px; height: 32px;" />
+          </div>
+          <h3 class="source-title">Twitter (X)</h3>
+          <p class="source-desc">
+            Sigo a los líderes de opinión y desarrolladores referentes en la industria para captar señales antes de que se vuelvan masivas.
+          </p>
+          <div class="source-tags">
+            <span class="tag">Líderes</span>
+            <span class="tag">Tech News</span>
+          </div>
+        </div>
+
+        <div class="glass-card source-card reveal reveal-delay-2">
+          <div class="source-icon">
+            <Google style="width: 32px; height: 32px;" />
+          </div>
+          <h3 class="source-title">Google News &amp; Search</h3>
+          <p class="source-desc">
+            Uso Google para búsquedas rápidas, documentación oficial y validación de fuentes de información técnica.
+          </p>
+          <div class="source-tags">
+            <span class="tag">Búsqueda</span>
+            <span class="tag">Documentación</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TENDENCIAS ===== -->
+  <section id="tendencias">
+    <div class="section-container">
+      <p class="section-label reveal">03 &mdash; Señales del Futuro</p>
+      <h2 class="section-title reveal">Tendencias <span>Identificadas</span></h2>
+      <div class="section-divider reveal"></div>
+
+      <div class="trends-grid">
+        <div class="glass-card trend-card reveal">
+          <span class="trend-number">01</span>
+          <div class="trend-content">
+            <h3 class="trend-title">IA Agéntica y Machine Learning</h3>
+            <p class="trend-desc">Sistemas autónomos integrados en flujos empresariales capaces de tomar decisiones independientes utilizando modelos de razonamiento avanzado.</p>
+            <div class="trend-bar-wrap">
+              <div class="trend-bar" style="width: 0%" data-width="95%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card trend-card reveal reveal-delay-1">
+          <span class="trend-number">02</span>
+          <div class="trend-content">
+            <h3 class="trend-title">Cloud y Edge Computing</h3>
+            <p class="trend-desc">Arquitecturas híbridas diseñadas para el procesamiento en tiempo real con un enfoque crítico en escalabilidad, disponibilidad y optimización de costos.</p>
+            <div class="trend-bar-wrap">
+              <div class="trend-bar" style="width: 0%" data-width="88%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card trend-card reveal reveal-delay-1">
+          <span class="trend-number">03</span>
+          <div class="trend-content">
+            <h3 class="trend-title">Ciberseguridad Avanzada</h3>
+            <p class="trend-desc">Implementación de IA defensiva para neutralizar amenazas automatizadas, ransomware y ataques sofisticados a sistemas de credenciales.</p>
+            <div class="trend-bar-wrap">
+              <div class="trend-bar" style="width: 0%" data-width="92%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card trend-card reveal reveal-delay-2">
+          <span class="trend-number">04</span>
+          <div class="trend-content">
+            <h3 class="trend-title">Data Engineering y Observabilidad</h3>
+            <p class="trend-desc">Gestión integral de datos como activo estratégico, combinando ingeniería de datos con monitoreo profundo de logs, métricas y trazas.</p>
+            <div class="trend-bar-wrap">
+              <div class="trend-bar" style="width: 0%" data-width="85%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card trend-card reveal reveal-delay-2">
+          <span class="trend-number">05</span>
+          <div class="trend-content">
+            <h3 class="trend-title">Sostenibilidad y Platform Engineering</h3>
+            <p class="trend-desc">Desarrollo de software "verde" y automatización de infraestructura mediante plataformas escalables (Kubernetes, Terraform, ArgoCD).</p>
+            <div class="trend-bar-wrap">
+              <div class="trend-bar" style="width: 0%" data-width="78%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OPORTUNIDADES ===== -->
+  <section id="oportunidades" class="opportunities-section">
+    <div class="section-container">
+      <p class="section-label reveal">04 &mdash; Horizonte 2026</p>
+      <h2 class="section-title reveal">Oportunidades <span>Globales</span></h2>
+      <div class="section-divider reveal"></div>
+
+      <div class="opp-list">
+        <div class="glass-card opp-item reveal">
+          <span class="opp-index">ROLE_01</span>
+          <div class="opp-content">
+            <h3 class="opp-title">AI/ML Engineer (Especialista en Agentes)</h3>
+            <p class="opp-desc">Capacidad para el escalado de agentes IA autónomos. Demanda global muy alta.</p>
+          </div>
+          <span class="opp-badge badge-high">$140-200K USD</span>
+        </div>
+
+        <div class="glass-card opp-item reveal reveal-delay-1">
+          <span class="opp-index">ROLE_02</span>
+          <div class="opp-content">
+            <h3 class="opp-title">Cloud Architect (Arquitecturas Híbridas)</h3>
+            <p class="opp-desc">Diseño de infraestructuras complejas con Kubernetes y automatización extrema. Demanda alta.</p>
+          </div>
+          <span class="opp-badge badge-high">$150-220K USD</span>
+        </div>
+
+        <div class="glass-card opp-item reveal reveal-delay-1">
+          <span class="opp-index">ROLE_03</span>
+          <div class="opp-content">
+            <h3 class="opp-title">Cybersecurity Engineer (IA Defensiva)</h3>
+            <p class="opp-desc">Protección proactiva y operaciones SOC automatizadas con IA. Demanda creciente.</p>
+          </div>
+          <span class="opp-badge badge-high">$130-180K USD</span>
+        </div>
+
+        <div class="glass-card opp-item reveal reveal-delay-2">
+          <span class="opp-index">ROLE_04</span>
+          <div class="opp-content">
+            <h3 class="opp-title">Data Engineer (Observabilidad &amp; Databricks)</h3>
+            <p class="opp-desc">Pipeline de datos a gran escala y gestión de activos clave con Databricks. Demanda alta.</p>
+          </div>
+          <span class="opp-badge badge-high">$130-170K USD</span>
+        </div>
+
+        <div class="glass-card opp-item reveal reveal-delay-2">
+          <span class="opp-index">ROLE_05</span>
+          <div class="opp-content">
+            <h3 class="opp-title">Platform Engineer (Infrastructure as Code)</h3>
+            <p class="opp-desc">Automatización cloud con Terraform y ArgoCD para reducir incidentes. Demanda alta.</p>
+          </div>
+          <span class="opp-badge badge-high">$140-190K USD</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PLAN 5 AÑOS ===== -->
+  <section id="plan">
+    <div class="section-container">
+      <p class="section-label reveal">05 &mdash; Hoja de Ruta</p>
+      <h2 class="section-title reveal">Mi Plan a <span>5 Años</span></h2>
+      <div class="section-divider reveal"></div>
+
+      <div class="plan-timeline">
+        <div class="glass-card plan-item reveal">
+          <div class="plan-dot"></div>
+          <p class="plan-year">◆ Año 1 · 2025/2026</p>
+          <h3 class="plan-phase">Fase I: Graduación e Inmersión</h3>
+          <p class="plan-desc">
+            Culminar con éxito la carrera de Ingeniería Informática. Consolidar la experiencia como desarrollador Full Stack participando en la creación de soluciones SaaS empresariales y establecer las bases teóricas de la computación en la nube.
+          </p>
+          <div class="plan-milestones">
+            <span class="milestone">🎓 Título de Ingeniero Informático</span>
+            <span class="milestone">☁️ Certificación AWS Solutions Architect</span>
+            <span class="milestone">💻 Exp. en SaaS Empresarial</span>
+            <span class="milestone">📝 Portafolio de proyectos real</span>
+          </div>
+        </div>
+
+        <div class="glass-card plan-item reveal reveal-delay-1">
+          <div class="plan-dot"></div>
+          <p class="plan-year">◆ Año 2 · 2027</p>
+          <h3 class="plan-phase">Fase II: Especialización Cloud &amp; DevOps</h3>
+          <p class="plan-desc">
+            Profundizar en la automatización de infraestructuras y despliegue continuo. Dominar herramientas de orquestación y servicios gestionados en la nube para optimizar sistemas complejos.
+          </p>
+          <div class="plan-milestones">
+            <span class="milestone">☸️ Certificación CKA (Kubernetes)</span>
+            <span class="milestone">🏗️ Dominio de Terraform / IaC</span>
+            <span class="milestone">🛠️ Especialización DevOps Senior</span>
+            <span class="milestone">💡 Ideación de SaaS Personal</span>
+          </div>
+        </div>
+
+        <div class="glass-card plan-item reveal reveal-delay-1">
+          <div class="plan-dot"></div>
+          <p class="plan-year">◆ Año 3 · 2028</p>
+          <h3 class="plan-phase">Fase III: Gerencia &amp; MVP Estratégico</h3>
+          <p class="plan-desc">
+            Transición hacia roles de liderazgo técnico y gestión de proyectos. Iniciar el desarrollo del Producto Mínimo Viable (MVP) de un SaaS propio diseñado para generar un impacto positivo en las personas.
+          </p>
+          <div class="plan-milestones">
+            <span class="milestone">📊 Certificación Scrum Master / PMP</span>
+            <span class="milestone">🚀 Desarrollo MVP SaaS Propio</span>
+            <span class="milestone">👥 Liderazgo de Células Técnicas</span>
+            <span class="milestone">🤝 Networking Estratégico</span>
+          </div>
+        </div>
+
+        <div class="glass-card plan-item reveal reveal-delay-2">
+          <div class="plan-dot"></div>
+          <p class="plan-year">◆ Año 4 · 2029</p>
+          <h3 class="plan-phase">Fase IV: Lanzamiento &amp; Escalamiento</h3>
+          <p class="plan-desc">
+            Lanzamiento oficial del SaaS personal. Enfoque en la adquisición de usuarios, escalabilidad de la plataforma y posicionamiento como Arquitecto Cloud Senior con visión de negocio.
+          </p>
+          <div class="plan-milestones">
+            <span class="milestone">🌟 Lanzamiento oficial SaaS</span>
+            <span class="milestone">📈 Escalamiento de Infraestructura</span>
+            <span class="milestone">🌎 Impacto en Usuarios Reales</span>
+            <span class="milestone">🏗️ Arquitectura de Alta Disponibilidad</span>
+          </div>
+        </div>
+
+        <div class="glass-card plan-item reveal reveal-delay-2">
+          <div class="plan-dot"></div>
+          <p class="plan-year">◆ Año 5 · 2030</p>
+          <h3 class="plan-phase">Fase V: Liderazgo de Impacto</h3>
+          <p class="plan-desc">
+            Consolidación como referente en Gerencia de Proyectos y Soluciones Cloud. Escalamiento del emprendimiento personal y enfoque en mentoría para la próxima generación de ingenieros.
+          </p>
+          <div class="plan-milestones">
+            <span class="milestone">🧭 Referente en Gerencia Tech</span>
+            <span class="milestone">💎 Consolidación del SaaS Propio</span>
+            <span class="milestone">🏛️ Master / MBA Especializado</span>
+            <span class="milestone">🔭 Roadmap Visión 2035</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p class="footer-logo">ANDRES CARDONA</p>
+    <p>// Portafolio de Inteligencia Estratégica &amp; Tecnológica &mdash; 2025</p>
+  </footer>
+
+</body>
+</html>
+
+<script>
+  // ===== PARTICLES =====
+  const canvas = document.getElementById('particles-canvas') as HTMLCanvasElement;
+  const ctx = canvas.getContext('2d')!;
+  let particles: Particle[] = [];
+  let animFrameId: number;
+
+  function resizeCanvas() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+  }
+
+  class Particle {
+    x: number; y: number;
+    vx: number; vy: number;
+    size: number; alpha: number;
+    color: string;
+
+    constructor() {
+      this.x = Math.random() * canvas.width;
+      this.y = Math.random() * canvas.height;
+      this.vx = (Math.random() - 0.5) * 0.3;
+      this.vy = (Math.random() - 0.5) * 0.3;
+      this.size = Math.random() * 1.5 + 0.5;
+      this.alpha = Math.random() * 0.5 + 0.1;
+      const hues = [195, 210, 220, 240];
+      this.color = `hsl(${hues[Math.floor(Math.random() * hues.length)]}, 100%, 65%)`;
+    }
+
+    update() {
+      this.x += this.vx;
+      this.y += this.vy;
+      if (this.x < 0) this.x = canvas.width;
+      if (this.x > canvas.width) this.x = 0;
+      if (this.y < 0) this.y = canvas.height;
+      if (this.y > canvas.height) this.y = 0;
+    }
+
+    draw() {
+      ctx.globalAlpha = this.alpha;
+      ctx.fillStyle = this.color;
+      ctx.beginPath();
+      ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  }
+
+  function initParticles() {
+    particles = Array.from({ length: 100 }, () => new Particle());
+  }
+
+  function connectParticles() {
+    for (let i = 0; i < particles.length; i++) {
+      for (let j = i + 1; j < particles.length; j++) {
+        const dx = particles[i].x - particles[j].x;
+        const dy = particles[i].y - particles[j].y;
+        const dist = Math.sqrt(dx * dx + dy * dy);
+        if (dist < 120) {
+          ctx.globalAlpha = (1 - dist / 120) * 0.12;
+          ctx.strokeStyle = '#00d4ff';
+          ctx.lineWidth = 0.5;
+          ctx.beginPath();
+          ctx.moveTo(particles[i].x, particles[i].y);
+          ctx.lineTo(particles[j].x, particles[j].y);
+          ctx.stroke();
+        }
+      }
+    }
+  }
+
+  function animateParticles() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    particles.forEach(p => { p.update(); p.draw(); });
+    connectParticles();
+    ctx.globalAlpha = 1;
+    animFrameId = requestAnimationFrame(animateParticles);
+  }
+
+  resizeCanvas();
+  initParticles();
+  animateParticles();
+  window.addEventListener('resize', () => { resizeCanvas(); initParticles(); });
+
+  // ===== NAVBAR SCROLL =====
+  const navbar = document.getElementById('navbar')!;
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 50);
+  });
+
+  // ===== SCROLL REVEAL =====
+  const revealEls = document.querySelectorAll('.reveal');
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+  revealEls.forEach(el => revealObserver.observe(el));
+
+  // ===== COUNTER ANIMATION =====
+  const counters = document.querySelectorAll<HTMLElement>('[data-target]');
+  const counterObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const el = entry.target as HTMLElement;
+        const target = parseInt(el.dataset.target!);
+        let current = 0;
+        const duration = 1500;
+        const step = target / (duration / 16);
+        const timer = setInterval(() => {
+          current += step;
+          if (current >= target) { current = target; clearInterval(timer); }
+          el.textContent = Math.floor(current) + '+';
+        }, 16);
+        counterObserver.unobserve(el);
+      }
+    });
+  }, { threshold: 0.5 });
+
+  counters.forEach(el => counterObserver.observe(el));
+
+  // ===== TREND BARS =====
+  const bars = document.querySelectorAll<HTMLElement>('.trend-bar');
+  const barObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const bar = entry.target as HTMLElement;
+        bar.style.width = bar.dataset.width!;
+        barObserver.unobserve(bar);
+      }
+    });
+  }, { threshold: 0.5 });
+
+  bars.forEach(bar => barObserver.observe(bar));
+</script>
